@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-11-28",
+    "date_label": "2026年11月28日",
+    "title": "今日 CA State Worker RTO 情报",
+    "developments": [
+      "【Reddit热议】社区转发萨克拉门托县明年1月起上调停车费；对四天 RTO 员工而言，通勤总成本再次成为讨论焦点。但该消息不是州政府、Caltrans 或雇主发布的停车政策，也不等于州雇员停车补贴有变。https://www.reddit.com/r/CAStateWorkers/comments/1xu4am0/sacramento_county_parking_costs_to_rise_as_new/",
+      "【Reddit热议】BU10 讨论帖持续要求加快反 RTO 行动；回复对罢工的法定条件、成员表决和合约状态存在分歧，并提到下一轮协商。均为匿名观点，未构成 CAPS、SEIU、PERB 或州方的新罢工/telework 通知。https://www.reddit.com/r/CAStateWorkers/comments/1xuinl2/what_happened_to_fighting_rto/",
+      "【官方】CalHR 现行指引仍以每周四天现场为默认；多于一天 telework 的请求须按个人情况、部门业务需要、MOU 及 ADA/FEHA 等程序逐案决定。既有远程协议且距 HQ 50 英里以上者，部门仍可依业务需要保留安排，并非自动豁免。https://www.calhr.ca.gov/wp-content/uploads/sites/361/2025/05/2025-Statewide-Telework-Guidance.pdf",
+      "【官方】SEIU 对 Caltrans/DOT 的最新公开更新仍是11月6日会谈：工会称曾追问四天到岗依据、答复延迟、个案豁免及 CalHR 指引，并提出 telework 和停车方案；工会称 DOT 全部拒绝且无反提案。未见 Caltrans 新的 hotelling、工位或排班公告。https://www.seiu1000.org/update-union-raises-telework-concerns-dot-rejects-proposals/",
+      "【官方】SEIU RTO 页面继续称 PERB 已就不当劳动行为指控发出 complaint，案件仍走程序；该程序不会自动暂停四天到岗，任何救济可能追溯适用。AB 1729 已被否决，今晚未见新的全州命令、PERB 裁定或立法替代案。https://www.seiu1000.org/rto/"
+    ],
+    "hot_topics": [
+      "通勤成本：萨克拉门托停车费上调讨论增加，但不代表州雇员停车政策变化。https://www.reddit.com/r/CAStateWorkers/comments/1xu4am0/sacramento_county_parking_costs_to_rise_as_new/",
+      "工会行动：社区期待下一步，但没有正式新罢工或 RTO 协议公告。https://www.reddit.com/r/CAStateWorkers/comments/1xuinl2/what_happened_to_fighting_rto/",
+      "个案豁免：四天现场是默认值，须依部门业务需要与既定流程审查。https://www.calhr.ca.gov/wp-content/uploads/sites/361/2025/05/2025-Statewide-Telework-Guidance.pdf",
+      "Caltrans/DOT：telework、停车与豁免协商未见公开新进展。https://www.seiu1000.org/update-union-raises-telework-concerns-dot-rejects-proposals/"
+    ],
+    "summary": "今日未见全州 RTO 新令；停车成本、个案豁免与 Caltrans/DOT 协商仍是州雇员最实际的关注点。"
+  },
+  {
     "date": "2026-11-27",
     "date_label": "2026年11月27日",
     "title": "今日 CA State Worker RTO 情报",

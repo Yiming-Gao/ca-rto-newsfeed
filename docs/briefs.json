@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-11-29",
+    "date_label": "2026年11月29日",
+    "title": "今日 CA State Worker RTO 情报",
+    "developments": [
+      "【Reddit热议】近期 RTO checks 讨论仍在发酵：多名员工称病假、恶劣天气、调换到岗日和 AWWS 的弹性被收紧，并有人听闻可能有 CalHR 到办公室核查。均为匿名经验或传闻，不能据此认定有全州审计或新出勤规则；应保留本部门书面指示。https://www.reddit.com/r/CAStateWorkers/comments/1xyph7v/rto_checks/",
+      "【Reddit热议】节后社区继续讨论单位间安排差异：有人称可在 RTO 日到办公室数小时后继续居家，也有人称假期周的半天到岗方案被管理层否决。它说明执行存在差异，但不是 CalHR、DGS 或 Caltrans 的统一换日、半天或额外 telework 政策。https://www.reddit.com/r/CAStateWorkers/comments/1xz22qj/next_week/ https://www.reddit.com/r/CAStateWorkers/comments/1xz28w2/love_my_leadership/",
+      "【官方】CalHR 现行 statewide telework guidance 仍以每周四天现场为默认；多于一天 telework 的请求应按个人情况、部门业务需要、适用 MOU 以及 ADA/FEHA 等程序逐案决定。距 HQ 较远或既有远程协议并不构成自动豁免。https://www.calhr.ca.gov/wp-content/uploads/sites/361/2025/05/2025-Statewide-Telework-Guidance.pdf",
+      "【官方】Caltrans/DOT 最新公开协商信息仍是11月6日会谈：SEIU 称其要求说明四天到岗依据、答复延迟、个案豁免和 CalHR 指引，并提出 telework 与停车方案；工会称 DOT 拒绝且无反提案。此为工会陈述，今晚未见 Caltrans 新的 hotelling、工位容量或排班公告。https://www.seiu1000.org/update-union-raises-telework-concerns-dot-rejects-proposals/",
+      "【官方】SEIU RTO 页面继续称，PERB 已对相关不当劳动行为指控发出 complaint，案件仍在程序中；工会也明确程序不会自动暂停四天到岗。AB 1729 已遭否决，今晚未见新 PERB 裁定、全州豁免或能即时改变排班的替代法案。https://www.seiu1000.org/rto/"
+    ],
+    "hot_topics": [
+      "出勤核查：社区有“巡查”传闻，但未见 CalHR 发布全州审计通知。https://www.reddit.com/r/CAStateWorkers/comments/1xyph7v/rto_checks/",
+      "节后弹性：半天到岗、提前离开等均为部门个案，须看书面安排。https://www.reddit.com/r/CAStateWorkers/comments/1xz22qj/next_week/",
+      "个案豁免：四天现场仍是默认，依业务需要、MOU 与法定程序审查。https://www.calhr.ca.gov/wp-content/uploads/sites/361/2025/05/2025-Statewide-Telework-Guidance.pdf",
+      "Caltrans/DOT：telework、停车和豁免协商尚无公开新突破。https://www.seiu1000.org/update-union-raises-telework-concerns-dot-rejects-proposals/",
+      "PERB 与立法：案件继续走程序，AB 1729 否决后未见立即替代措施。https://www.seiu1000.org/rto/"
+    ],
+    "summary": "今日未见全州 RTO 新令；出勤核查传闻与部门弹性差异升温，Caltrans/DOT 协商和书面排班仍是关键。"
+  },
+  {
     "date": "2026-11-28",
     "date_label": "2026年11月28日",
     "title": "今日 CA State Worker RTO 情报",

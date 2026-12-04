@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-03",
+    "date_label": "2026年12月3日",
+    "title": "今日 CA State Worker RTO 情报",
+    "developments": [
+      "【官方】SEIU Local 1000 新增12月10日线上 Legislative Strategy Meeting：在 AB 1729 被否决后，为2027立法周期讨论更强的 telework 保护与成员意见。该会议是组织和立法策略安排，不会自行改变各部门当前四天 RTO 排班。https://www.seiu1000.org/rto/",
+      "【官方】CalHR 的2026 RTO 资源页仍写明，混合办公州雇员须每周至少四天回办公室；部门可就通勤、停车、弹性排班和福利资源提供指引，但页面没有宣布新的全州豁免、hotelling 规则或固定工位要求。https://benefits.calhr.ca.gov/rto/",
+      "【官方】Caltrans/DOT 最近公开的协商记录仍是11月6日会谈：SEIU 称其追问四天到岗的业务依据、答复延迟、个案豁免及 CalHR 指引，并提出 telework 与停车方案；工会称 DOT 拒绝且未给反提案。未见 Caltrans 新的办公容量、hotelling 或排班公告。https://www.seiu1000.org/update-union-raises-telework-concerns-dot-rejects-proposals/",
+      "【Reddit热议】今日社区帖围绕12月10日会议讨论：有人把它理解为合同谈判与立法同步推进，也有人称本年协商或将转向州方“最终方案”。这些是匿名解读，并非 SEIU、PERB 或州方的正式谈判结果；不能据此认定 RTO 已获调整。https://www.reddit.com/r/CAStateWorkers/comments/1yc41vy/what_does_this_latest_seiu_announcement_mean_for/",
+      "【Reddit热议】假期前后，社区继续出现“部分部门可多日居家”及“四个半天到办公室后被叫停”的个案说法，显示执行可能不一；没有可核实的全州额外 telework 规则。员工应以直属部门书面排班、获批的 accommodation 或紧急通知为准。https://www.reddit.com/r/CAStateWorkers/comments/1xz22qj/next_week/"
+    ],
+    "hot_topics": [
+      "2027立法：SEIU 12月10日讨论 AB 1729 后的 telework 保护路线。https://www.seiu1000.org/rto/",
+      "当前基线：CalHR 页面仍列每周至少四天办公室。https://benefits.calhr.ca.gov/rto/",
+      "Caltrans/DOT：telework、停车和个案豁免协商未见公开突破。https://www.seiu1000.org/update-union-raises-telework-concerns-dot-rejects-proposals/",
+      "合同传闻：Reddit 对“最终方案”的说法不是正式结果。https://www.reddit.com/r/CAStateWorkers/comments/1yc41vy/what_does_this_latest_seiu_announcement_mean_for/",
+      "假期弹性：多日居家与半天到岗均属个案，须看书面通知。https://www.reddit.com/r/CAStateWorkers/comments/1xz22qj/next_week/"
+    ],
+    "summary": "今日未见全州 RTO 新令；四天到岗仍为基线，12月10日 SEIU 立法策略会与 Caltrans/DOT 后续协商最值得关注。"
+  },
+  {
     "date": "2026-12-02",
     "date_label": "2026年12月2日",
     "title": "今日 CA State Worker RTO 情报",

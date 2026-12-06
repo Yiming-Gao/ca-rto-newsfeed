@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-05",
+    "date_label": "2026年12月5日",
+    "title": "今日 CA State Worker RTO 情报",
+    "developments": [
+      "【官方】SEIU Local 1000 的 RTO 页面继续预告12月10日会员线上 Legislative Strategy Meeting：在 AB 1729 被州长否决后，为2027立法期讨论如何加强州雇员 telework 保护、吸取上届推动法案的经验并收集会员意见。该会议是组织与立法策略活动，不会自动改写任何部门现行四天 RTO 排班。https://www.seiu1000.org/rto/",
+      "【官方】CalHR 的2026 RTO 资源页仍载明，州雇员须每周至少四天回办公室，原定2025年7月1日的要求已延至2026年7月1日；页面列出通勤、停车、FlexElect 照护账户及 FAQ 资源。今晚未见该页新增全州豁免、固定工位、hoteling 或弹性到岗规则，员工仍须查看直属部门书面指引。https://benefits.calhr.ca.gov/rto/",
+      "【官方】Caltrans/DOT 最新公开 RTO 说明仍为11月6日会谈。SEIU 称其询问四天到岗的业务依据、部门答复延迟、个案豁免和遵守 CalHR 指引的情况，并提出扩大 telework 与停车方案；工会称 DOT 全部拒绝且未给反提案。此为工会对协商的陈述，未见 Caltrans 新的办公容量、hoteling 或排班公告。https://www.seiu1000.org/update-union-raises-telework-concerns-dot-rejects-proposals/",
+      "【官方】SEIU 的合同页面仍只公开10月30日调解和原定11月20日后续场次，并强调调解内容依法保密；telework 仍属谈判议题，但没有发布新的暂定协议、已批准的 RTO 例外或可执行 telework 条款。任何新条款须先达成 tentative agreement 并经会员批准，不能把诉求或传闻当成已生效政策。https://www.seiu1000.org/2026contract/",
+      "【Reddit热议】r/CAStateWorkers 最新可见帖仍在讨论州方是否依法向工会提供资料，以及有关州长当选人对 SEIU/telework 的社媒转帖；另有员工因微软服务故障质疑仍须赴办公室。这些均是个人观点或社区转发，不是 CalHR、PERB 或部门命令，不能据此判断 RTO 已调整。https://www.reddit.com/r/CAStateWorkers/new/"
+    ],
+    "hot_topics": [
+      "12月10日：SEIU 会员将讨论 AB 1729 后的2027 telework 立法路线。https://www.seiu1000.org/rto/",
+      "当前基线：CalHR 仍列每周至少四天办公室，并建议以部门通知为准。https://benefits.calhr.ca.gov/rto/",
+      "Caltrans/DOT：telework、停车、业务依据与个案豁免协商未见公开突破。https://www.seiu1000.org/update-union-raises-telework-concerns-dot-rejects-proposals/",
+      "合同谈判：没有新的暂定协议或已生效 telework 条款。https://www.seiu1000.org/2026contract/",
+      "社区信息：资料争议、社媒转帖和系统故障讨论均不等同于新 RTO 政策。https://www.reddit.com/r/CAStateWorkers/new/"
+    ],
+    "summary": "今日未见全州 RTO 新令；四天到岗仍是基线，重点关注12月10日 SEIU 策略会与 Caltrans/DOT 后续协商。"
+  },
+  {
     "date": "2026-12-04",
     "date_label": "2026年12月4日",
     "title": "今日 CA State Worker RTO 情报",

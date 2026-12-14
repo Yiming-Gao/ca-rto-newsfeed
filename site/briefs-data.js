@@ -1,5 +1,25 @@
 window.BRIEFS_DATA = [
   {
+    "date": "2026-12-13",
+    "date_label": "2026年12月13日",
+    "title": "今日 CA State Worker RTO 情报",
+    "developments": [
+      "【官方】SEIU Local 1000 的RTO页面仍未发布12月10日 Legislative Strategy Meeting 的会议纪要、暂定协议或可立即变更排班的结果；页面只确认工会正为2027立法期继续争取telework保护。现阶段四天RTO与部门书面安排没有因此改变。https://www.seiu1000.org/rto/",
+      "【官方】同一页面仍称，RTO相关 PERB complaint 正在程序中，工会也仍在合同谈判中主张telework；但PERB程序不会自动暂停既有实施，谈判条款须经暂定协议和会员批准才能生效。https://www.seiu1000.org/rto/",
+      "【官方】CalHR的RTO资源页未显示新的全州豁免、假期统一远程、固定工位或hoteling规则。已实施的最低四天现场框架仍由部门按业务需要、MOU和书面通知具体执行，个案安排不等于全州政策。https://benefits.calhr.ca.gov/rto/",
+      "【官方】Caltrans/DOT 最近公开RTO协商仍停在11月6日：SEIU称其就扩大telework、停车、四天到岗业务依据与个案豁免提出方案，DOT拒绝且未提反方案；尚未见Caltrans公布新的办公容量、共享工位或假期排班规则。https://www.seiu1000.org/update-union-raises-telework-concerns-dot-rejects-proposals/",
+      "【Reddit热议】社区有员工称本部门一年有四个固定telework周、其中三个在12月；也有人因通勤成本、医疗费用和telework不确定性考虑离开州政府。这些都是匿名个案与感受，不能推断其他部门、Caltrans或全州已放宽RTO。https://www.reddit.com/r/CAStateWorkers/comments/1yitcpv/wfh_for_the_holidays/ https://www.reddit.com/r/CAStateWorkers/comments/1yjgg63/anyone_else_seriously_considering_leaving_state/"
+    ],
+    "hot_topics": [
+      "SEIU：策略会后尚无公开新RTO条款或执行时间表。https://www.seiu1000.org/rto/",
+      "PERB与谈判：均在进行，均不会自动改写当前排班。https://www.seiu1000.org/rto/",
+      "CalHR：未见全州假期远程、hoteling或通用豁免更新。https://benefits.calhr.ca.gov/rto/",
+      "Caltrans/DOT：办公空间、停车、telework和个案豁免无公开新公告。https://www.seiu1000.org/update-union-raises-telework-concerns-dot-rejects-proposals/",
+      "社区个案：12月固定远程安排须以本部门书面通知为准。https://www.reddit.com/r/CAStateWorkers/comments/1yitcpv/wfh_for_the_holidays/"
+    ],
+    "summary": "今日未见新的全州RTO命令或策略会正式成果；四天到岗仍是基线，假期安排与例外以部门书面通知为准。"
+  },
+  {
     "date": "2026-12-12",
     "date_label": "2026年12月12日",
     "title": "今日 CA State Worker RTO 情报",

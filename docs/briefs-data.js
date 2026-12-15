@@ -1,5 +1,25 @@
 window.BRIEFS_DATA = [
   {
+    "date": "2026-12-14",
+    "date_label": "2026年12月14日",
+    "title": "今日 CA State Worker RTO 情报",
+    "developments": [
+      "【官方】SEIU Local 1000 的RTO页面在12月10日 Legislative Strategy Meeting 后仍未公布会议纪要、法案文本、暂定协议或新的返岗日；页面只将活动定位为为2027立法期争取telework保护。现有部门排班不会因该活动自动改变。https://www.seiu1000.org/rto/",
+      "【官方】CalHR RTO资源页仍写明全州最低四天现场工作的实施基线；页面新增的是与返岗衔接的FlexElect DCRA变更窗口，并要求员工就本部门具体通勤、排班和工作场所指引联系部门，而非发布统一假期远程、hoteling或豁免规则。https://benefits.calhr.ca.gov/rto/",
+      "【官方】Caltrans/DOT公开的RTO协商最新记录仍为11月6日：SEIU就四天到岗的业务依据、telework、停车及个案豁免提出问题和方案，DOT拒绝并未给出反方案。暂未见Caltrans发布新的HQ/地区办公容量、共享工位或年末排班公告。https://www.seiu1000.org/update-union-raises-telework-concerns-dot-rejects-proposals/",
+      "【Reddit热议】一则持续更新的假期帖中，有匿名Caltrans员工称目前被要求按时到岗和离岗；另有员工称其部门或办公室获准年末临时telework。这些转述相互不一，显示决定可能在部门、地区或管理层级作出，不能当作全州或Caltrans统一放宽。https://www.reddit.com/r/CAStateWorkers/comments/1yitcpv/wfh_for_the_holidays/",
+      "【Reddit热议】近期风暴讨论也有员工称Caltrans部分地区曾由主管或地区主管通知临时telework，另一些岗位仍需现场；讨论者引用紧急情况条款，但未提供12月14日新的全州政策或正式Caltrans通告。遇天气、办公点关闭或安全风险时，应以本单位书面通知为准。https://www.reddit.com/r/CAStateWorkers/comments/1yaal3o/caltrans_urges_limiting_travel/ https://www.reddit.com/r/CAStateWorkers/comments/1xz28w2/love_my_leadership/"
+    ],
+    "hot_topics": [
+      "SEIU：策略会后尚无公开的新条款、法案文本或返岗时间表。https://www.seiu1000.org/rto/",
+      "CalHR：四天现场基线未变，DCRA变更窗口与返岗日期衔接。https://benefits.calhr.ca.gov/rto/",
+      "Caltrans/DOT：仍无新的办公容量、hoteling或年末排班公告。https://www.seiu1000.org/update-union-raises-telework-concerns-dot-rejects-proposals/",
+      "假期telework：匿名报告有差异，仅以部门书面通知为准。https://www.reddit.com/r/CAStateWorkers/comments/1yitcpv/wfh_for_the_holidays/",
+      "天气应对：临时远程安排可能按地区与岗位不同。https://www.reddit.com/r/CAStateWorkers/comments/1yaal3o/caltrans_urges_limiting_travel/"
+    ],
+    "summary": "今日未见全州RTO新令；四天现场基线未变，年末或天气相关远程安排须以所属部门的书面通知为准。"
+  },
+  {
     "date": "2026-12-13",
     "date_label": "2026年12月13日",
     "title": "今日 CA State Worker RTO 情报",

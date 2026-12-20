@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-19",
+    "date_label": "2026年12月19日",
+    "title": "今日 CA State Worker RTO 情报",
+    "developments": [
+      "【Reddit热议】员工讨论是否因返岗和通勤成本离开州政府；也有人认为退休福利、岗位稳定性及私营部门条件值得权衡。匿名评论仅反映个人经验。https://www.reddit.com/r/CAStateWorkers/comments/1yjgg63/anyone_else_seriously_considering_leaving_state/",
+      "【官方】CalHR返岗资源继续列出每周至少四天现场工作的基线；具体排班和合理便利应向所在部门确认。该页面并非今日新命令。https://benefits.calhr.ca.gov/rto/",
+      "【官方】SEIU此前称，Caltrans/DOT拒绝了工会关于远程工作、停车和个案豁免的方案；这份协商记录不是今日的新结果，工位及共享办公安排应向单位核实。https://www.seiu1000.org/update-union-raises-telework-concerns-dot-rejects-proposals/",
+      "【官方】SEIU继续公布返岗争议及远程工作倡议；相关申诉不等于现行部门排班自动暂停。https://www.seiu1000.org/rto/",
+      "【官方】AB 1729此前遭州长否决，并非新近生效的远程工作保障；可查官方立法记录了解历史进度。https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1729"
+    ],
+    "hot_topics": [
+      "通勤、薪酬和退休福利影响留任选择。https://www.reddit.com/r/CAStateWorkers/comments/1yjgg63/anyone_else_seriously_considering_leaving_state/",
+      "Caltrans停车、工位与豁免安排。https://www.seiu1000.org/update-union-raises-telework-concerns-dot-rejects-proposals/",
+      "四天现场基线和部门具体排班。https://benefits.calhr.ca.gov/rto/",
+      "工会返岗争议与立法倡议。https://www.seiu1000.org/rto/"
+    ],
+    "summary": "近期焦点仍是返岗成本和部门实施细节，社区意见不代表正式政策变化。"
+  },
+  {
     "date": "2026-12-18",
     "date_label": "2026年12月18日",
     "title": "今日 CA State Worker RTO 情报",

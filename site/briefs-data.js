@@ -1,5 +1,24 @@
 window.BRIEFS_DATA = [
   {
+    "date": "2026-12-20",
+    "date_label": "2026年12月20日",
+    "title": "今日 CA State Worker RTO 情报",
+    "developments": [
+      "【Reddit热议】12月20日仍有员工在近期讨论串里谈及漫长通勤、费用与是否离开州政府；有人建议暂时休假并观察就业市场。这些是个人经历，不代表全体员工。https://www.reddit.com/r/CAStateWorkers/comments/1yk7b43/rto_is_seriously_making_me_reconsider_my_career/",
+      "【Reddit热议】较早的假期讨论中，有人称所在部门安排固定远程周，也有自称 Caltrans 员工表示安排不同；匿名说法未经证实，不能当作统一假期豁免。https://www.reddit.com/r/CAStateWorkers/comments/1yitcpv/removed/",
+      "【官方】SEIU Local 1000 此前公布与 CalSTA 的协商记录：运输机构计划自7月1日起每周到办公室四天；该记录是历史协商背景，并非今日新通知。https://www.seiu1000.org/telework-update-calsta-june26/",
+      "【官方】CalHR 的 BU 9 协议记录了 RTO 延后至2026年7月1日恢复的安排；具体远程协议及例外仍应查本部门现行通知。https://eservices.calhr.ca.gov/enterprisehrpublic/mou/OfficialMOU?moucontentid=39",
+      "【官方】AB 1729 已遭州长否决；该法案不能视为现行远程办公保障。立法后续以官方状态为准。https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1729"
+    ],
+    "hot_topics": [
+      "通勤、工作选择与留任讨论。https://www.reddit.com/r/CAStateWorkers/comments/1yk7b43/rto_is_seriously_making_me_reconsider_my_career/",
+      "假期远程安排因部门而异，需核实主管通知。https://www.reddit.com/r/CAStateWorkers/comments/1yitcpv/removed/",
+      "Caltrans 所属运输机构的协商历史。https://www.seiu1000.org/telework-update-calsta-june26/",
+      "AB 1729 官方立法状态。https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1729"
+    ],
+    "summary": "假期排班与通勤压力仍是焦点，具体豁免请以部门正式通知为准。"
+  },
+  {
     "date": "2026-12-19",
     "date_label": "2026年12月19日",
     "title": "今日 CA State Worker RTO 情报",

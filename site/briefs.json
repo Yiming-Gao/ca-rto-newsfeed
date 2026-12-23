@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-22",
+    "date_label": "2026年12月22日",
+    "title": "今日 CA State Worker RTO 情报",
+    "developments": [
+      "【Reddit热议】近期讨论聚焦不同团队的到岗和假期远程安排：有人称管理层与普通员工待遇不同，也有人担心比较影响现有灵活性；匿名说法未经独立核实。https://www.reddit.com/r/CAStateWorkers/comments/1yqbviq/hey_lil_worker_bee/",
+      "【Reddit热议】员工分享长途通勤对健康和职业选择的影响，有人考虑调岗或离开州政府；这些经历不能代表所有部门。https://www.reddit.com/r/CAStateWorkers/comments/1yk7b43/rto_is_seriously_making_me_reconsider_my_career/",
+      "【官方】SEIU Local 1000公布的 Caltrans/DOT 协商记录显示，双方11月6日讨论远程办公、停车和个案豁免，部门拒绝工会提议；这是既有记录，并非今日新协议。https://www.seiu1000.org/update-union-raises-telework-concerns-dot-rejects-proposals/",
+      "【官方】SEIU Local 1000正为2027年立法会期推进远程工作保护；AB 1729此前遭州长否决，目前不能视为生效保障。https://www.seiu1000.org/rto/ https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1729",
+      "【官方】CalHR返岗资源供员工查询；具体到岗安排及合理便利应以部门通知和个案审查为准。未查到适用于全州的假期统一豁免新通知。https://benefits.calhr.ca.gov/rto/"
+    ],
+    "hot_topics": [
+      "假期远程安排和团队之间的公平性。https://www.reddit.com/r/CAStateWorkers/comments/1yqbviq/hey_lil_worker_bee/",
+      "长途通勤、健康和留任。https://www.reddit.com/r/CAStateWorkers/comments/1yk7b43/rto_is_seriously_making_me_reconsider_my_career/",
+      "Caltrans停车、豁免与工会协商。https://www.seiu1000.org/update-union-raises-telework-concerns-dot-rejects-proposals/",
+      "2027年远程工作立法与 AB 1729 状态。https://www.seiu1000.org/rto/"
+    ],
+    "summary": "返岗执行和通勤压力仍受关注，假期安排及豁免请向所在部门核实。"
+  },
+  {
     "date": "2026-12-21",
     "date_label": "2026年12月21日",
     "title": "今日 CA State Worker RTO 情报",

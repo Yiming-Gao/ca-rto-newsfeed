@@ -1,5 +1,24 @@
 window.BRIEFS_DATA = [
   {
+    "date": "2026-12-23",
+    "date_label": "2026年12月23日",
+    "title": "今日 CA State Worker RTO 情报",
+    "developments": [
+      "【Reddit热议】近期员工讨论到岗规定在团队之间执行不同；有评论提及圣诞周调整远程工作日的请求，也有人担心比较不同团队会减少灵活性。匿名说法未经独立核实，不能代表统一政策。https://www.reddit.com/r/CAStateWorkers/comments/1yqbviq/removed/",
+      "【Reddit热议】另有员工分享长途通勤、交通延误与健康压力，考虑调岗或离开州政府；这些是个人经历，不能推断所有部门情况。https://www.reddit.com/r/CAStateWorkers/comments/1yk7b43/rto_is_seriously_making_me_reconsider_my_career/",
+      "【官方】SEIU Local 1000的既有记录显示，工会与 Caltrans 所属交通部门11月6日协商返岗影响；部门拒绝工会提出的方案。这是历史协商记录，并非今日新协议。https://www.seiu1000.org/update-union-raises-telework-concerns-dot-rejects-proposals/",
+      "【官方】SEIU Local 1000列出远程工作立法策略及劳动关系委员会程序；其页面说明相关程序不会自动暂停已经实施的返岗安排。后续结果应以正式公告为准。https://www.seiu1000.org/rto/",
+      "【官方】州长行政令要求部门逐案考虑超过一天的远程工作请求，并兼顾适用合同、合理便利及相关法律；员工应向所在部门确认申请方式。该令为既有规定。https://www.gov.ca.gov/wp-content/uploads/2025/03/RTO-EO-3.3.25_-GGN-signed.pdf"
+    ],
+    "hot_topics": [
+      "节日期间换远程工作日与团队公平性。https://www.reddit.com/r/CAStateWorkers/comments/1yqbviq/removed/",
+      "长途通勤、健康和留任压力。https://www.reddit.com/r/CAStateWorkers/comments/1yk7b43/rto_is_seriously_making_me_reconsider_my_career/",
+      "Caltrans返岗影响与工会协商。https://www.seiu1000.org/update-union-raises-telework-concerns-dot-rejects-proposals/",
+      "远程工作立法及个案豁免。https://www.seiu1000.org/rto/"
+    ],
+    "summary": "近期讨论聚焦节日灵活性与通勤压力，具体返岗安排仍以部门正式通知和个案审查为准。"
+  },
+  {
     "date": "2026-12-22",
     "date_label": "2026年12月22日",
     "title": "今日 CA State Worker RTO 情报",

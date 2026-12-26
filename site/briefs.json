@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-25",
+    "date_label": "2026年12月25日",
+    "title": "今日 CA State Worker RTO 情报",
+    "developments": [
+      "【Reddit热议】圣诞节评论延续前一天的到岗讨论：有人称获准从周三远程工作至月底，也有人称团队只在周四远程。均为匿名个人说法，未独立核实，不代表全州安排。https://www.reddit.com/r/CAStateWorkers/comments/1ysw5pl/whos_still_in_the_office_today/",
+      "【Reddit热议】另有员工描述节前仍须完整到岗、值班，或因照护问题请假；不同岗位的工作需要和主管安排可能不同，具体工时应向部门确认。https://www.reddit.com/r/CAStateWorkers/comments/1ysw5pl/whos_still_in_the_office_today/",
+      "【官方】SEIU Local 1000此前公布与 Caltrans 所属交通部门的协商记录：工会提出远程工作、停车及例外安排，部门拒绝提案；这不是今日达成的新协议。https://www.seiu1000.org/update-union-raises-telework-concerns-dot-rejects-proposals/",
+      "【官方】州长既有行政令要求部门逐案考虑每周超过一天的远程工作请求，并遵守适用合同及合理便利要求；节日安排或个案申请以部门通知为准。https://www.gov.ca.gov/wp-content/uploads/2025/03/RTO-EO-3.3.25_-GGN-signed.pdf",
+      "【官方】SEIU Local 1000的返岗页面列出立法、协商及劳动关系委员会途径；AB 1729此前遭否决，相关讨论不等于已产生新的法律保障。https://www.seiu1000.org/rto/ https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1729"
+    ],
+    "hot_topics": [
+      "节日远程工作期限与团队差异。https://www.reddit.com/r/CAStateWorkers/comments/1ysw5pl/whos_still_in_the_office_today/",
+      "节日前值班、工时和照护安排。https://www.reddit.com/r/CAStateWorkers/comments/1ysw5pl/whos_still_in_the_office_today/",
+      "Caltrans停车、远程工作与协商。https://www.seiu1000.org/update-union-raises-telework-concerns-dot-rejects-proposals/",
+      "个案申请、工会行动及立法后续。https://www.seiu1000.org/rto/"
+    ],
+    "summary": "节日工作安排因团队而异；匿名经验仅供参考，具体规则请向部门确认。"
+  },
+  {
     "date": "2026-12-24",
     "date_label": "2026年12月24日",
     "title": "今日 CA State Worker RTO 情报",

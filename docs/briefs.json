@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-27",
+    "date_label": "2026年12月27日",
+    "title": "今日 CA State Worker RTO 情报",
+    "developments": [
+      "【Reddit热议】近期员工讨论节日期间远程日调整：有人称申请将周五远程日换到本周较早时间，也有人抱怨不同部门执行不一。匿名评论未核实，不能当作全州规定。https://www.reddit.com/r/CAStateWorkers/comments/1yqbviq/removed/",
+      "【Reddit热议】有员工讨论离开州政府，理由包括返岗通勤和工作生活平衡；也有评论分享其他岗位的远程安排。个人经验不能代表所有部门或招聘条件。https://www.reddit.com/r/CAStateWorkers/comments/1yjgg63/anyone_else_seriously_considering_leaving_state/",
+      "【官方】现行行政令要求部门按适用合同、合理便利及其他法律，逐案考虑每周超过一天的远程工作请求；具体申请仍需向所在部门确认。https://www.gov.ca.gov/wp-content/uploads/2025/03/RTO-EO-3.3.25_-GGN-signed.pdf",
+      "【官方】SEIU Local 1000此前公布与 Caltrans 所属交通部门的协商记录：工会提出远程工作、停车及例外安排，部门拒绝提案；这是既有记录，并非今日新协议。https://www.seiu1000.org/update-union-raises-telework-concerns-dot-rejects-proposals/",
+      "【官方】AB 1729此前遭州长否决；工会继续在返岗页面列出协商和劳动争议途径，不能将后续倡议视为已经生效的新保障。https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1729 https://www.seiu1000.org/rto/"
+    ],
+    "hot_topics": [
+      "节日远程日调整与部门差异。https://www.reddit.com/r/CAStateWorkers/comments/1yqbviq/removed/",
+      "通勤成本、离职与留才。https://www.reddit.com/r/CAStateWorkers/comments/1yjgg63/anyone_else_seriously_considering_leaving_state/",
+      "Caltrans 停车及远程工作协商。https://www.seiu1000.org/update-union-raises-telework-concerns-dot-rejects-proposals/",
+      "远程工作个案申请与合理便利。https://www.gov.ca.gov/wp-content/uploads/2025/03/RTO-EO-3.3.25_-GGN-signed.pdf"
+    ],
+    "summary": "节日排班和留才仍是讨论焦点；具体远程安排以部门通知及个案决定为准。"
+  },
+  {
     "date": "2026-12-26",
     "date_label": "2026年12月26日",
     "title": "今日 CA State Worker RTO 情报",

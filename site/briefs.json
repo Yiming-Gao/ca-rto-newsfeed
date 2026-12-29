@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-28",
+    "date_label": "2026年12月28日",
+    "title": "今日 CA State Worker RTO 情报",
+    "developments": [
+      "【Reddit热议】近期有员工称单程通勤约两小时，正重新考虑州政府职业；评论也讨论部门之间远程安排差异。匿名经历未经独立核实，不能代表所有岗位。https://www.reddit.com/r/CAStateWorkers/comments/1yk7b43/rto_is_seriously_making_me_reconsider_my_career/",
+      "【Reddit热议】Caltrans 旧讨论中，员工分享不同地区的停车压力、工位不足及轮流到岗说法；这些是个人报告，不能视为统一规定，实际安排应向主管确认。https://www.reddit.com/r/CAStateWorkers/comments/1uwdrlt/caltrans_rto_info_sharing_what_is_your/",
+      "【官方】SEIU Local 1000 的既有记录显示，工会11月6日与 Caltrans 所属交通部门协商，提出远程、停车和例外问题，部门拒绝相关提案；这不是今天的新协议。https://www.seiu1000.org/update-union-raises-telework-concerns-dot-rejects-proposals/",
+      "【官方】工会称劳动关系委员会程序仍在继续，但不会阻止既有返岗要求执行；员工应遵守本部门现行通知，工会提出的远程与停车条件仍属提案。https://www.seiu1000.org/rto/",
+      "【官方】AB 1729 已于9月被州长否决；工会表示计划在下一立法周期继续推动，不能将倡议当作已经生效的保护。https://www.seiu1000.org/rto/"
+    ],
+    "hot_topics": [
+      "长途通勤、离职意愿与留才。https://www.reddit.com/r/CAStateWorkers/comments/1yk7b43/rto_is_seriously_making_me_reconsider_my_career/",
+      "Caltrans 工位、停车及地区排班差异。https://www.reddit.com/r/CAStateWorkers/comments/1uwdrlt/",
+      "远程申请、例外及工会协商进度。https://www.seiu1000.org/rto/",
+      "AB 1729 否决后的立法方向。https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1729"
+    ],
+    "summary": "通勤和办公空间仍受关注，远程安排与例外以部门现行通知和个案决定为准。"
+  },
+  {
     "date": "2026-12-27",
     "date_label": "2026年12月27日",
     "title": "今日 CA State Worker RTO 情报",

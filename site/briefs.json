@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-30",
+    "date_label": "2026年12月30日",
+    "title": "今日 CA State Worker RTO 情报",
+    "developments": [
+      "【Reddit热议】风雨期间，员工分享的安排不一：有人获准本周居家，也有人称须到岗或使用个人假期；均为未经独立核实的个人报告，不能代表整个部门。https://www.reddit.com/r/CAStateWorkers/comments/1ywthxo/which_agencies_are_allowing_storm_related/",
+      "【Reddit热议】一则转述消费者事务部门邮件的帖子称，暂未批准增加远程天数，但可与主管讨论调整原定远程日；遇道路封闭或疏散等情况应联系主管。邮件真实性及适用范围未独立核实。https://www.reddit.com/r/CAStateWorkers/comments/1ywwxdp/no_telework_despite_bad_weather_email_sent_out/",
+      "【Reddit热议】Caltrans 员工讨论中，有人称所在地区鼓励远程，有人称萨克拉门托仍须到岗；另有办公室暖气故障的个人报告。地区安排和设施状况均未独立证实。https://www.reddit.com/r/CAStateWorkers/comments/1yxl442/really_caltrans/",
+      "【官方】现有行政令要求部门依适用合同、合理便利及法律，逐案考虑每周超过一天的远程申请；风雨期间具体安排仍应向所在部门确认。https://www.gov.ca.gov/wp-content/uploads/2025/03/RTO-EO-3.3.25_-GGN-signed.pdf",
+      "【官方】SEIU Local 1000 的11月记录称，工会与交通部门讨论远程例外和停车，部门拒绝工会提案；这是既有协商记录，并非今日新协议。https://www.seiu1000.org/update-union-raises-telework-concerns-dot-rejects-proposals/"
+    ],
+    "hot_topics": [
+      "风雨通勤、临时远程与请假选择。https://www.reddit.com/r/CAStateWorkers/comments/1ywthxo/which_agencies_are_allowing_storm_related/",
+      "Caltrans 各地区和萨克拉门托安排差异。https://www.reddit.com/r/CAStateWorkers/comments/1yxl442/really_caltrans/",
+      "调换远程日及恶劣天气个案处理。https://www.reddit.com/r/CAStateWorkers/comments/1ywwxdp/no_telework_despite_bad_weather_email_sent_out/",
+      "远程例外、停车和工会协商。https://www.seiu1000.org/update-union-raises-telework-concerns-dot-rejects-proposals/"
+    ],
+    "summary": "风雨下各单位安排受到关注，具体到岗与远程要求请向主管核实。"
+  },
+  {
     "date": "2026-12-29",
     "date_label": "2026年12月29日",
     "title": "今日 CA State Worker RTO 情报",

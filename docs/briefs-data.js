@@ -1,5 +1,24 @@
 window.BRIEFS_DATA = [
   {
+    "date": "2026-12-31",
+    "date_label": "2026年12月31日",
+    "title": "今日 CA State Worker RTO 情报",
+    "developments": [
+      "【Reddit热议】Caltrans 讨论中，有人称地区办公室鼓励风雨期间远程，也有萨克拉门托员工称仍须到岗；另有人报告办公室暖气故障。均为匿名个人说法，尚未独立核实，不能推断全部门统一安排。https://www.reddit.com/r/CAStateWorkers/comments/1yxl442/really_caltrans/",
+      "【Reddit热议】萨克拉门托市中心办公楼是否关闭引发争议。发帖人转述管理层称部分必要岗位需到场，危险路况可向主管提出个案；该转述及具体楼宇安排尚未独立核实。https://www.reddit.com/r/CAStateWorkers/comments/1yx5jio/downtown_sac_state_buildings_stayed_open_despite/",
+      "【Reddit热议】一则据称来自消费者事务部门的邮件表示暂不增加远程天数，但可与主管商量调换原有远程日；洪水、封路等特殊情况应联系主管。邮件真实性及适用范围未经独立核实。https://www.reddit.com/r/CAStateWorkers/comments/1ywwxdp/no_telework_despite_bad_weather_email_sent_out/",
+      "【官方】SEIU Local 1000 的既有页面称，工会正通过劳动关系委员会程序和合同谈判争取远程保障；员工仍应遵循所在部门现行指示。页面并未宣布新的远程协议。https://www.seiu1000.org/RTO/",
+      "【官方】AB 1729 已遭否决；工会此前安排12月10日会员会议，讨论2027年立法策略。该会议通知不代表新法已通过，也不说明会议结果。https://www.seiu1000.org/RTO/"
+    ],
+    "hot_topics": [
+      "风雨通勤安全与主管临时安排。https://www.reddit.com/r/CAStateWorkers/comments/1ywwxdp/no_telework_despite_bad_weather_email_sent_out/",
+      "Caltrans 地区差异与办公室设施。https://www.reddit.com/r/CAStateWorkers/comments/1yxl442/really_caltrans/",
+      "萨克拉门托必要岗位与个案处理。https://www.reddit.com/r/CAStateWorkers/comments/1yx5jio/downtown_sac_state_buildings_stayed_open_despite/",
+      "工会谈判、申诉程序及未来立法。https://www.seiu1000.org/RTO/"
+    ],
+    "summary": "风雨期间远程安排因单位而异，具体要求请向主管核实。"
+  },
+  {
     "date": "2026-12-30",
     "date_label": "2026年12月30日",
     "title": "今日 CA State Worker RTO 情报",
